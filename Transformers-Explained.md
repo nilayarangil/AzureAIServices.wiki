@@ -95,6 +95,12 @@ Scientists are still improving Transformers to make them even smarter. Some futu
 * **Better Understanding of Meaning**: Teaching AI to truly understand emotions and deeper meanings in language.
 * **New Applications**: Using Transformers in fields like medicine, law, and education to analyze complex information.
 
+## References
+
+
+
+* [Attention is all you need](https://arxiv.org/abs/1706.03762)
+* [Transformer Explainer](https://poloclub.github.io/transformer-explainer/)
 
 ## **Conclusion**
 
